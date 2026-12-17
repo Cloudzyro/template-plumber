@@ -6,7 +6,7 @@ import { site } from "../data/site";
   <div class="wrap grid">
     <div>
       <p class="name">{site.name}</p>
-      <p class="muted">Family owned in Marlow County since {site.since}</p>
+      <p class="muted">Family run in south-east London since {site.since}</p>
       <p class="muted">{site.license}</p>
       <p class="muted">{site.insured}</p>
     </div>
@@ -33,7 +33,7 @@ import { site } from "../data/site";
       <p class="head">Shop</p>
       <address class="muted">
         {site.address.street}<br />
-        {site.address.city}, {site.address.region} {site.address.postal}
+        {site.address.city} {site.address.postal}
       </address>
       <ul class="links">
         {site.nav.map((n) => <li><a href={n.href}>{n.label}</a></li>)}

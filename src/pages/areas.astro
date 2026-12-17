@@ -5,15 +5,15 @@ import Icon from "../components/Icon.astro";
 import { site, areas, areaNote } from "../data/site";
 ---
 
-<Base title="Areas served" description="Towns and ZIP codes Halvorsen Plumbing & Drain serves across Marlow County, Minnesota, with no trip charge.">
+<Base title="Areas served" description={`Areas and postcodes ${site.name} covers across south-east London, with no travel charge.`}>
   <PageHead title="Areas we serve" intro={areaNote} />
 
-  <section class="wrap areas" aria-label="Towns and ZIP codes">
+  <section class="wrap areas" aria-label="Areas and postcodes">
     <table>
       <thead>
         <tr>
-          <th scope="col">Town</th>
-          <th scope="col">ZIP codes</th>
+          <th scope="col">Area</th>
+          <th scope="col">Postcodes</th>
         </tr>
       </thead>
       <tbody>
@@ -34,7 +34,7 @@ import { site, areas, areaNote } from "../data/site";
 
     <aside class="aside">
       <h2>Not on the list?</h2>
-      <p>Call and give us your ZIP code. If we can't get to you, we'll tell you straight away and suggest someone who can.</p>
+      <p>Call and give us your postcode. If we can't get to you, we'll tell you straight away and suggest someone who can.</p>
       <a class="btn btn-ink" href={site.phoneHref}><Icon name="phone" />{site.phone}</a>
     </aside>
   </section>

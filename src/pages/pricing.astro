@@ -5,7 +5,7 @@ import PriceTable from "../components/PriceTable.astro";
 import { site, pricing, formatPrice } from "../data/site";
 ---
 
-<Base title="Pricing guide" description="What plumbing costs at Halvorsen Plumbing & Drain: service call, hourly labor, after-hours rates and typical prices for common jobs.">
+<Base title="Pricing guide" description={`What plumbing costs at ${site.name}: call-out, hourly labour, out-of-hours rates and typical prices for common jobs, including VAT.`}>
   <PageHead
     title="Pricing guide"
     intro="What we charge, written down. Ranges cover most jobs; we confirm a fixed price on site before any work starts."
@@ -22,7 +22,7 @@ import { site, pricing, formatPrice } from "../data/site";
     </div>
     <div class="rate wide">
       <p class="label">{pricing.afterHours.label}</p>
-      <p class="figure">1.5x labor</p>
+      <p class="figure">1.5x labour</p>
       <p class="note">{pricing.afterHours.note}</p>
     </div>
   </section>

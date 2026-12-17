@@ -6,7 +6,7 @@ import Icon from "../components/Icon.astro";
 import { site } from "../data/site";
 ---
 
-<Base title="Get a quote" description="Ask Halvorsen Plumbing & Drain for a fixed-price plumbing quote. We call back within two working hours.">
+<Base title="Get a quote" description={`Ask ${site.name} for a fixed-price quote. We call back within two working hours.`}>
   <PageHead title="Get a quote" intro="Tell us what's wrong and where. We call back within two working hours with a price, or a time to come and look." />
 
   <section class="wrap layout">
@@ -15,16 +15,16 @@ import { site } from "../data/site";
       <div class="urgent-card dark">
         <h2>Water running now?</h2>
         <ol>
-          <li>Turn off the main shutoff valve, usually where the water line enters the house.</li>
-          <li>Switch off the water heater if the leak is near it.</li>
+          <li>Turn off the stopcock, usually under the kitchen sink or where the water pipe comes into the house.</li>
+          <li>Switch off the boiler and any immersion heater if the leak is near them.</li>
           <li>Call us. A plumber answers, day or night.</li>
         </ol>
         <a class="btn btn-copper" href={site.phoneHref}><Icon name="phone" />{site.phone}</a>
       </div>
       <dl class="facts">
-        <div><dt>Service call</dt><dd>Waived if we do the work</dd></div>
-        <div><dt>Warranty</dt><dd>Two years on labor</dd></div>
-        <div><dt>License</dt><dd>{site.license}</dd></div>
+        <div><dt>Call-out</dt><dd>Waived if we do the work</dd></div>
+        <div><dt>Guarantee</dt><dd>Two years on our work</dd></div>
+        <div><dt>Registered</dt><dd>{site.license}</dd></div>
       </dl>
     </aside>
   </section>
